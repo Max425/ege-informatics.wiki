@@ -1,5 +1,1 @@
-hfp lfd
-f
-f
-f
-f
+2 номер https://github.com/Max425/EGE_inf_2023/wiki/2-номер
