@@ -1,2 +1,2 @@
 ### Всё, что нужно для подготовки к ЕГЭ по информатике!
-[1. ГРафы](https://github.com/Max425/EGE_inf_2023.wiki.git)
+[1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/№-1.-Графы)
