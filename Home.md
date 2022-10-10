@@ -4,4 +4,5 @@
 *тут скоро будут ссылки*
 
 ## Задания!
-[1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/№-1.-Графы)
+[1. Графы.](https://github.com/Max425/EGE_inf_2023/wiki/№-1.-Графы)
+[2. Алгебра логики.](https://github.com/Max425/EGE_inf_2023/wiki/2.-Алгебра логики)
