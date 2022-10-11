@@ -1,8 +1,18 @@
 # Шпаргалка для подготовки к ЕГЭ по информатике
 
 # Полезные материалы
-*тут скоро будут ссылки*
+[Удобная онлайн среда для программирования](https://colab.research.google.com/)
 
+[Видео: "как скачать PyCharm"](https://www.youtube.com/watch?v=rpTQoVvncGI)
+*на ЕГЭ лучше всего программировать именно в нём*
+
+[Инструкция по бесплатной установке Microsoft Office](https://docviewer.yandex.ru/view/284438529/?*=%2BAoA3Og5nAtq6ViBFB7VukF9ki17InVybCI6InlhLWRpc2s6Ly8vZGlzay%2FQl9Cw0LPRgNGD0LfQutC4L9Cj0YHRgtCw0L3QvtCy0LrQsCBNaWNyb3NvZnQgT2ZmaWNlIDIwMTYudHh0IiwidGl0bGUiOiLQo9GB0YLQsNC90L7QstC60LAgTWljcm9zb2Z0IE9mZmljZSAyMDE2LnR4dCIsIm5vaWZyYW1lIjpmYWxzZSwidWlkIjoiMjg0NDM4NTI5IiwidHMiOjE2NjU1MjA3Mjg2NDYsInl1IjoiMjkzMDgzNDg5MTY0MzU0NTg0MyJ9)
+
+[Классная группа для подготовки к ЕГЭ по информатике](https://vk.com/ege_info_open)
+
+[Сайт Полякова с хорошими заданиями](https://kpolyakov.spb.ru/school/ege/generate.htm)
+
+[Решу ЕГЭ информатика](https://inf-ege.sdamgia.ru/)
 # Задания
 [1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/1.-Графы)
 
