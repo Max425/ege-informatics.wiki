@@ -13,6 +13,8 @@
 [Сайт Полякова с хорошими заданиями](https://kpolyakov.spb.ru/school/ege/generate.htm)
 
 [Решу ЕГЭ информатика](https://inf-ege.sdamgia.ru/)
+
+[КЕГЭ - супер сайт](https://kompege.ru/)
 # Задания
 [1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/1.-Графы)
 
