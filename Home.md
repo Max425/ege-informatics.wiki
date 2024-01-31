@@ -16,7 +16,11 @@
 
 [КЕГЭ - супер сайт](https://kompege.ru/)
 
+## Полезные файлы
+
 [Файл с теорией по Python](https://github.com/Max425/lab_rep/files/14107909/shpora_piton.2.pdf)
+
+[Лекция по Python из вуза](https://drive.google.com/file/d/1vn_4kyoRAbLqjJIau92UoC7pdKgRPnHl/view?usp=sharing)
 
 # Задания
 [1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/1.-Графы)
