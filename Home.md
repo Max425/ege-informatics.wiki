@@ -15,6 +15,9 @@
 [Решу ЕГЭ информатика](https://inf-ege.sdamgia.ru/)
 
 [КЕГЭ - супер сайт](https://kompege.ru/)
+
+[Файл с теорией по Python](https://github.com/Max425/lab_rep/files/14107909/shpora_piton.2.pdf)
+
 # Задания
 [1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/1.-Графы)
 
