@@ -22,6 +22,8 @@
 
 [Лекция по Python из вуза](https://drive.google.com/file/d/1vn_4kyoRAbLqjJIau92UoC7pdKgRPnHl/view?usp=sharing)
 
+[Крутая книга по алгоритмам](https://drive.google.com/file/d/1bjWbg619amQWrWemFg8ZG2uE0kXf5jac/view?usp=sharing)
+
 # Задания
 [1. Графы](https://github.com/Max425/EGE_inf_2023/wiki/1.-Графы)
 
