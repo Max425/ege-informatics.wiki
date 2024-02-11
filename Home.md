@@ -16,6 +16,8 @@
 
 [КЕГЭ - супер сайт](https://kompege.ru/)
 
+**[Сборник вариантов 2024](https://vk.com/wall-205865487_10963)**
+
 ## Полезные файлы
 
 [Файл с теорией по Python](https://github.com/Max425/lab_rep/files/14107909/shpora_piton.2.pdf)
