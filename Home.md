@@ -65,7 +65,7 @@
 
 [19, 20, 21. Теория игр](https://github.com/Max425/EGE_inf_2023/wiki/19,-20,-21.-Теория-игр)
 
-[22. ?](https://github.com/Max425/EGE_inf_2023/wiki/22.-%3F)
+[22. Процессы](https://github.com/Max425/ege-informatics/wiki/22.-Процессы)
 
 [23. Исполнитель преобразующий число](https://github.com/Max425/EGE_inf_2023/wiki/23.-Исполнитель-преобразующий-число)
 
