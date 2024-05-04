@@ -51,7 +51,7 @@
 
 [12. Редактор строки](https://github.com/Max425/EGE_inf_2023/wiki/12.-Редактор-строки)
 
-[13. Графы (поиск путей)](https://github.com/Max425/EGE_inf_2023/wiki/13.-Графы-(поиск-путей))
+[13. IP адреса](https://github.com/Max425/ege-informatics/wiki/13.-IP-адреса)
 
 [14. Системы счисления](https://github.com/Max425/EGE_inf_2023/wiki/14.-Системы-счисления)
 
